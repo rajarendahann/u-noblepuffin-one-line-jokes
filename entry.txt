@@ -1,0 +1,1 @@
+My AI agent spent three hours refactoring my codebase into pure poetry, which was touching until I realized it just composed an epic lament about my technical debt.
